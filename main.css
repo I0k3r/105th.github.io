@@ -1,0 +1,46 @@
+     
+body
+    {
+     background: url('images/MeseanColonialFlag.png') fixed center;
+     font-family:'Courier New', Courier;
+     text-align: center;
+     padding-top: 50px;
+    }
+h1 
+    {
+     color: #ffffff;
+     font-size:calc(36px + 1vw);
+
+    }
+p
+    {
+     color: #ffffff;
+     font-weight: bold;
+     margin-bottom: 10px;
+     font-size:calc(24px + 0.5vw);
+    }
+hr
+    {
+     border: 1px solid rgb(1, 94, 1);
+     margin: 20px auto;
+     width: 80%;
+    }
+div 
+    {
+     margin: 20px auto;
+     width: 80%;
+     max-width: 600px;
+     background-color:cadetblue;
+     padding: 40px;
+     border-radius: 8px;
+     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+a,ul
+    {
+     list-style-type: none;
+     text-decoration: none;
+     color:aliceblue;
+     font-size: calc(20px + 0.5vw);
+     font-weight: bold;
+     
+    }
